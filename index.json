@@ -1,0 +1,71 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "ML",
+  "name": "Mali"
+ },
+ "at": "2026-12-07T19:09:36Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 48467,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 12300,
+   "bytes": 899801,
+   "south": 9.8972,
+   "north": 12.5921
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 12009,
+   "bytes": 899756,
+   "south": 12.592,
+   "north": 12.7075
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 12642,
+   "bytes": 899769,
+   "south": 12.7077,
+   "north": 14.4334
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 11516,
+   "bytes": 787340,
+   "south": 14.4335,
+   "north": 25.3162
+  }
+ ],
+ "bytes": 3486666,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 19110,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 13450,
+    "bytes": 899768,
+    "south": 10.1446,
+    "north": 14.3262
+   },
+   {
+    "file": "cities/part-0002.json",
+    "count": 5660,
+    "bytes": 382610,
+    "south": 14.3264,
+    "north": 24.7986
+   }
+  ],
+  "bytes": 1282378,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-ml",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 13070
+}
